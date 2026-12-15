@@ -6,6 +6,21 @@ All notable changes to `tilttek/quests-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.0-alpha - 2026-12-15
+
+### Added
+
+- `time_limit` and `together` in a quest's configuration and definition, and `split` in a reward's, read by
+  `tilttek/quests`; `tilttek:quests:list` marks a reward split.
+- `DbalInvitationStore` and the table `tilttek_quests_invitation`, keyed on quest and member, for the invitations to
+  the team quests that start together; exported and erased with the member through `phil/privacy-bundle`.
+- The states `gathering` and `expired`, in English and French.
+
+### Changed
+
+- Requires `tilttek/quests` 0.4.0-alpha, released beside this version, for `time_limit`, `together` and `split`; earlier
+  versions are no longer accepted.
+
 ## 0.3.3-alpha - 2026-12-11
 
 ### Added

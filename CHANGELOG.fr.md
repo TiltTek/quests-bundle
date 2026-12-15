@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=914284b40a5dabe753ad95dff78396d09fdc19d5f0451e9e620e5d65815f6e9a -->
+<!-- phil-dev source-sha256=127b55589a8e3d9b950618ad218a0cdbc6ae075feda3914b04c580cb4c0dba57 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `tilttek/quests-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.0-alpha - 2026-12-15
+
+### Ajouté
+
+- `time_limit` et `together` dans la configuration et la définition d'une quête, et `split` dans celles d'une
+  récompense, lus par `tilttek/quests` ; `tilttek:quests:list` marque une récompense partagée.
+- `DbalInvitationStore` et la table `tilttek_quests_invitation`, de clé quête et membre, pour les invitations aux
+  quêtes d'équipe qui démarrent ensemble ; exportées et effacées avec le membre par `phil/privacy-bundle`.
+- Les états `gathering` et `expired`, en anglais et en français.
+
+### Modifié
+
+- Exige `tilttek/quests` 0.4.0-alpha, publiée en même temps que cette version, pour `time_limit`, `together` et `split`
+  ; les versions antérieures ne sont plus acceptées.
 
 ## 0.3.3-alpha - 2026-12-11
 
