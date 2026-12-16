@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=127b55589a8e3d9b950618ad218a0cdbc6ae075feda3914b04c580cb4c0dba57 -->
+<!-- phil-dev source-sha256=145bdcb3c48b87b099660e59dc4eb88221920df6f59fa2d90577867f6532bab1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `tilttek/quests-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.1-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `tilttek/quests` 0.5.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.4.0-alpha - 2026-12-15
 
