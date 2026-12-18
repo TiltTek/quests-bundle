@@ -6,6 +6,15 @@ All notable changes to `tilttek/quests-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.2-alpha - 2026-12-18
+
+### Security
+
+- With the next release of `tilttek/quests`, the draws of the quests of the day are keyed on a key derived from
+  `draw.salt` (`%kernel.secret%` by default) by HKDF-SHA256, no longer on the secret itself: every member's quests of
+  the day change once, on the day of the upgrade, and a rebuild replays the past draws under the new key.
+- Requires `tilttek/quests` 0.5.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.4.1-alpha - 2026-12-16
 
 ### Security
