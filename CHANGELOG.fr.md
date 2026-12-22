@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ddc7db6c8d3e9a8cb2d71bc7da2f29d3b8761ad42f7214621e05f4fdf5a0ec12 -->
+<!-- phil-dev source-sha256=d8628ffef8f6e595d1c2082628807a5081083bfd125c5ba70cfc07f2f7ace350 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,24 @@
 Tous les changements notables de `tilttek/quests-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.3-alpha - 2026-12-22
+
+### Modifié
+
+- Le tableau des quêtes d'un membre a un budget de requêtes dans les tests. Les exigences de développement prennent
+  `phil/dev-tools` 0.9, qui les compte.
+
+### Corrigé
+
+- Une quête qui revient à des dates calculées, dans un autre fuseau que celui de l'horloge, commence à son minuit autour
+  d'un changement d'heure, quand l'horloge est dans un fuseau qui en a un : l'écart était d'une heure.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.4.2-alpha - 2026-12-18
 
