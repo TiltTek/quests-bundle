@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=96b0b48a4217869ef26d5d5e2b99e86f7fa31e54d6cd871a75fd5beb41301e2a -->
+<!-- phil-dev source-sha256=5902a418cdb429c3a9061ce4df1251e128bd6f0295b84a7c2824bd0bfc6684a7 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,27 @@
 Tous les changements notables de `tilttek/quests-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.6.0-alpha - 2027-01-01
+
+**À la mise à niveau** : exécutez la migration que le prochain `doctrine:migrations:diff` écrit, qui ajoute une colonne
+à `tilttek_quests_contribution` et garde chaque ligne. Voir [Mise à niveau depuis la
+0.5](doc/fr/database.md#mise-à-niveau-depuis-la-05).
+
+### Sécurité
+
+- Refuse `tilttek/activity-bundle` avant la 0.3.1-alpha quand il est installé, dont l'export d'un membre pouvait perdre
+  ses dernières entrées ; les versions antérieures ne sont plus acceptées.
+
+### Ajouté
+
+- Les étapes `distinct` de `tilttek/quests` 0.6, dont la colonne `mark` garde les marques.
+
+### Modifié
+
+- Exige `tilttek/quests` 0.6, la version mineure qu'ouvre sa branche principale, et aucune plus ancienne.
+- Les dépendances de développement acceptent `tilttek/activity` 0.2, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.1.
 
 ## 0.5.0-alpha - 2026-12-29
 
